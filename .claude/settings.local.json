@@ -10,7 +10,13 @@
       "Bash(git push *)",
       "Bash(git -C /c/Users/Laser/cs163-group18 remote -v)",
       "Bash(git -C /c/Users/Laser/cs163-group18-winfactors remote -v)",
-      "Bash(git *)"
+      "Bash(git *)",
+      "Bash(awk -F: '$1 >= 9600 && $1 <= 10000 {print}')",
+      "Bash(awk -F: '$1 >= 9500 {print}')",
+      "Bash(awk 'NR>=9619 && /\"source\":/ {flag=1} flag {print NR\": \"$0; if \\(/^\\\\]$/\\) exit}' /c/Users/Laser/cs163-group18-winfactors/src/analysis_and_visualization.ipynb)",
+      "Bash(awk NR==9617,NR==9720 *)",
+      "Bash(awk NR>=7790 && NR<=7920 *)",
+      "Bash(awk NR>=7920 && NR<=7990 *)"
     ]
   }
 }
