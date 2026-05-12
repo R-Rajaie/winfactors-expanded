@@ -4,7 +4,13 @@
       "Bash(ls:*)",
       "Bash(python3:*)",
       "Bash(PYTHONIOENCODING=utf-8 python3:*)",
-      "Bash(python:*)"
+      "Bash(python:*)",
+      "Bash(git add *)",
+      "Bash(git commit -m ' *)",
+      "Bash(git push *)",
+      "Bash(git -C /c/Users/Laser/cs163-group18 remote -v)",
+      "Bash(git -C /c/Users/Laser/cs163-group18-winfactors remote -v)",
+      "Bash(git *)"
     ]
   }
 }
